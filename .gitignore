@@ -1,0 +1,11 @@
+# Ignore Google Cloud service account
+service_account.json
+
+# Ignore Python virtual environment
+venv/
+
+# Ignore MacOS system files
+.DS_Store
+
+# Ignore logs
+*.log
